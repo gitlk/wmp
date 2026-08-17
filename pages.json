@@ -1,0 +1,126 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "质保服务中心",
+        "navigationBarBackgroundColor": "#22c55e",
+        "navigationBarTextStyle": "white",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/auth/login",
+      "style": {
+        "navigationBarTitleText": "登录授权",
+        "navigationBarBackgroundColor": "#22c55e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/verify/result",
+      "style": {
+        "navigationBarTitleText": "防伪查询",
+        "navigationBarBackgroundColor": "#22c55e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/warranty/register",
+      "style": {
+        "navigationBarTitleText": "质保登记",
+        "navigationBarBackgroundColor": "#22c55e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/warranty/list",
+      "style": {
+        "navigationBarTitleText": "我的质保",
+        "navigationBarBackgroundColor": "#22c55e",
+        "navigationBarTextStyle": "white",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/warranty/detail",
+      "style": {
+        "navigationBarTitleText": "质保详情",
+        "navigationBarBackgroundColor": "#22c55e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/aftersale/list",
+      "style": {
+        "navigationBarTitleText": "售后工单",
+        "navigationBarBackgroundColor": "#22c55e",
+        "navigationBarTextStyle": "white",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/aftersale/create",
+      "style": {
+        "navigationBarTitleText": "提交工单",
+        "navigationBarBackgroundColor": "#22c55e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/aftersale/detail",
+      "style": {
+        "navigationBarTitleText": "工单详情",
+        "navigationBarBackgroundColor": "#22c55e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/user/profile",
+      "style": {
+        "navigationBarTitleText": "个人中心",
+        "navigationBarBackgroundColor": "#22c55e",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "质保码小程序",
+    "navigationBarBackgroundColor": "#22c55e",
+    "backgroundColor": "#f3f4f6",
+    "usingComponents": {}
+  },
+  "tabBar": {
+    "color": "#6b7280",
+    "selectedColor": "#16a34a",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tab-home.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/warranty/list",
+        "text": "质保",
+        "iconPath": "static/tab-warranty.png",
+        "selectedIconPath": "static/tab-warranty-active.png"
+      },
+      {
+        "pagePath": "pages/aftersale/list",
+        "text": "售后",
+        "iconPath": "static/tab-aftersale.png",
+        "selectedIconPath": "static/tab-aftersale-active.png"
+      },
+      {
+        "pagePath": "pages/user/profile",
+        "text": "我的",
+        "iconPath": "static/tab-user.png",
+        "selectedIconPath": "static/tab-user-active.png"
+      }
+    ]
+  }
+}
